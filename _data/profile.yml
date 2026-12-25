@@ -3,12 +3,10 @@ secondary_name: "(刘伟)"
 navbar_name: "Wei Liu"
 
 positions:
-- name: Research Scientist, LLM &amp; VLM Post-Training
-- name: Tencent Youtu Lab, Shenzhen, China
-  logo: /assets/images/badges/tencent.svg
+- name: Foundation Model Researcher
 
 email: "ustclwwx@gmail.com"
-cv_link: /assets/files/cv.pdf
+# cv_link: /assets/files/cv.pdf  # 顶栏已有 CV 入口，此处不重复展示
 gscholar: 3to3lqMAAAAJ
 github: iamweiliu
 # twitter:
@@ -18,61 +16,24 @@ github: iamweiliu
 short_bio_text_justify: false
 short_bio: >-
   <p>
-    I am a Research Scientist at <strong>Tencent Youtu Lab</strong>, working on post-training and reinforcement learning (RL) for large language models (LLMs), vision-language models (VLMs), and software engineering agents (e.g., <em>Youtu-VL-4B</em> and <em>Youtu-30B-A3B</em>). Previously, I led Multimodal Post-Training (SFT) for the <em>HY-Vision / Hunyuan Vision</em> series at <strong>Tencent TEG Hunyuan</strong> (2024–2025), worked as a Senior Research Scientist on <em>SenseChat</em> LLM post-training and remote sensing foundation models at <strong>SenseTime</strong> (2022–2024), and served as an Algorithm Expert on industrial visual intelligence at <strong>Alibaba DAMO Academy</strong> (2019–2022).
+    I am currently a Researcher at Tencent Youtu Lab, leading the reinforcement learning group for large language models (LLMs) and vision-language models (VLMs). My work focuses on advancing RL algorithms to enhance reasoning and agentic capabilities in foundation models, bridging algorithmic innovation with scalable post-training systems. Previously, I led the supervised fine-tuning (SFT) group within Tencent's Hunyuan Multimodal team, where our models achieved top-tier performance on LMArena Vision and powered multimodal understanding in Tencent Yuanbao. I received my Ph.D. in Computer Science from The University of Hong Kong (HKU) in 2019, advised by <a href="https://i.cs.hku.hk/~kykwong/index.html" target="_blank">Prof. Kenneth K. Y. Wong</a>.
   </p>
-  <p>
-    I received my Ph.D. in Computer Science from <strong>The University of Hong Kong (HKU)</strong> in 2019, advised by Prof. Kenneth K. Y. Wong, and my B.Eng. in Automation from the <strong>University of Science and Technology of China (USTC)</strong> in 2014 (Rank 3/85), advised by Prof. Qiang Ling and Prof. Dr.-Ing. Jörn Ostermann.
-  </p>
-  <p>
-    <strong>Research Interests:</strong> Vision-Language Models (SFT, visual reasoning CoT, reward modeling, multimodal &amp; agentic RL), Large Language Models (post-training, policy optimization, hard-example learning, RAG), and Computer Vision (visual foundation models, object detection, semantic segmentation, scene text recognition). <em>Worshipper of Data-Centric AI.</em>
+  <p class="mb-0">
+    My research interests center on post-training for LLMs and VLMs, with a particular focus on reinforcement learning for complex reasoning and agentic tasks, as well as reward modeling and evaluation. More recently, I have also been exploring unified multimodal models and streaming video understanding.
   </p>
 
-# portrait_url: /assets/images/photos/portrait.jpg  # 如需显示个人头像，放入照片后取消注释即可
+portrait_url: /assets/images/photos/portrait.jpg
 # portrait_caption: ""
 
 education:
 - name: The University of Hong Kong (HKU)
-  logo: /assets/images/badges/hku.svg
-  dept: Department of Computer Science
-  position: "Ph.D. (Advisor: Prof. Kenneth K. Y. Wong)"
-  date: Sep. 2014 - Jun. 2019
+  logo: /assets/images/badges/hku.png
+  position: 'Ph.D. in Computer Science · Supervisor: <a href="https://i.cs.hku.hk/~kykwong/index.html" target="_blank" rel="noopener noreferrer">Prof. Kenneth K. Y. Wong</a>'
+  date: "Sep. 2014 – Jun. 2019"
 - name: University of Science and Technology of China (USTC)
-  logo: /assets/images/badges/ustc.svg
-  dept: Department of Automation
-  position: B.Eng. (GPA 3.91/4.3, Rank 3/85)
-  date: Sep. 2010 - Jul. 2014
-
-experience:
-- name: Tencent Youtu Lab
-  logo: /assets/images/badges/tencent.svg
-  dept: LLM &amp; VLM Post-Training
-  position: Research Scientist
-  date: Dec. 2025 - Present
-- name: Tencent TEG Hunyuan
-  logo: /assets/images/badges/tencent.svg
-  dept: Multimodal LLM Post-Training
-  position: Research Scientist &amp; SFT Lead
-  date: Oct. 2024 - Dec. 2025
-- name: SenseTime
-  logo: /assets/images/badges/sensetime.svg
-  dept: LLM Post-Training &amp; Remote Sensing Foundation Models
-  position: Senior Research Scientist
-  date: Jul. 2022 - Oct. 2024
-- name: Alibaba DAMO Academy
-  logo: /assets/images/badges/damo.svg
-  dept: City Brain Lab, Industrial Visual Intelligence
-  position: Algorithm Expert
-  date: Jul. 2019 - Jul. 2022
-- name: Baidu
-  logo: /assets/images/badges/baidu.svg
-  dept: Computer Vision Dept. &amp; Institute of Deep Learning (IDL)
-  position: Research Intern
-  date: 2015–2016, 2018
-- name: Leibniz University Hannover
-  logo: /assets/images/badges/luh.svg
-  dept: Institut für Informationsverarbeitung (TNT)
-  position: Exchange Research Intern
-  date: Feb. 2014 - May 2014
+  logo: /assets/images/badges/ustc.png
+  position: "B.Eng. in Automation"
+  date: "Sep. 2010 – Jul. 2014"
 
 awards:
 - name: Shenzhen Peacock Plan Class C Talent (深圳市孔雀计划 C 类人才)
@@ -87,3 +48,6 @@ awards:
   date: 2012 - 2013
 - name: USTC Outstanding Undergraduate Scholarship (1st &amp; 2nd Class)
   date: 2010 - 2012
+
+service:
+- name: "Reviewer: ICLR, CVPR, EMNLP, ECCV"
